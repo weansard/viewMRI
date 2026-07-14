@@ -1,0 +1,38 @@
+# === PHI / local scan libraries — never commit ===
+desktop/data/
+data/
+**/studies/
+*.dcm
+*.dicom
+*.ima
+
+# === Dependencies ===
+node_modules/
+desktop/node_modules/
+web/
+web/node_modules/
+
+# === Build / caches ===
+desktop/out/
+desktop/dist/
+web/.next/
+dist/
+out/
+*.tsbuildinfo
+
+# === Python ===
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# === Env / OS / editors ===
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/
+*.swp
